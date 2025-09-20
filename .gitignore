@@ -1,0 +1,14 @@
+# Maven
+/target
+**/target/
+
+# IntelliJ / Eclipse / VSCode
+.idea/
+.project
+.classpath
+.settings/
+*.iml
+.vscode/
+
+# OS
+.DS_Store

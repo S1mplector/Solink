@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?import javafx.scene.layout.*?>
+<?import javafx.scene.control.*?>
+<BorderPane xmlns:fx="http://javafx.com/fxml" fx:controller="com.solink.poetry.presentation.MainController">
+    <left>
+        <VBox spacing="6" prefWidth="250" style="-fx-padding: 10;">
+            <children>
+                <Label text="Poems" />
+                <ListView fx:id="poemList" />
+            </children>
+        </VBox>
+    </left>
+    <center>
+        <VBox spacing="6" style="-fx-padding: 10;">
+            <children>
+                <Label text="Title" />
+                <TextField fx:id="poemTitle" />
+                <Label text="Body" />
+                <TextArea fx:id="poemBody" prefRowCount="10" wrapText="true" />
+                <Label text="Tags (comma separated)" />
+                <TextField fx:id="poemTags" />
+                <HBox spacing="6">
+                    <children>
+                        <Button fx:id="addButton" text="Add" onAction="#onAddPoem" />
+                        <Button fx:id="saveButton" text="Save" onAction="#onSavePoem" />
+                        <Button fx:id="deleteButton" text="Delete" onAction="#onDeletePoem" />
+                    </children>
+                </HBox>
+            </children>
+        </VBox>
+    </center>
+</BorderPane>
+
